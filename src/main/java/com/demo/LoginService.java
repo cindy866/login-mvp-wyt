@@ -1,6 +1,7 @@
 package com.demo;
 
 public class LoginService {
+    // V1.0 finished
     private static final String VALID_USER = "admin";
     private static final String VALID_PASS = "password123";
 
